@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anmol Notifications</title>
+</head>
+<body>
+    <h1>Anmol Notification Test 😂</h1>
+    <button onclick="sendNotification()">
+        Test Notification
+    </button>
+
+    <script>
+        function sendNotification() {
+            if ("Notification" in window) {
+                Notification.requestPermission().then(permission => {
+                    if (permission === "granted") {
+                        new Notification("Anmol 😂", {
+                            body: "Hello bro! Surprise! 🎉"
+                        });
+                    }
+                });
+            }
+        }
+    </script>
+</body>
+</html>
